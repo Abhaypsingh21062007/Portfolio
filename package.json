@@ -1,0 +1,14 @@
+{
+  "name": "abhay-portfolio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@vercel/blob": "^3.0.0"
+  },
+  "engines": {
+    "node": "24.x"
+  }
+}

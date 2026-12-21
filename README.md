@@ -1,6 +1,6 @@
 # Abhay Pratap Singh — Portfolio
 
-Extract the ZIP and open the portfolio folder in VS Code. Open index.html in a browser or use VS Code Live Server. No build step is required.
+Open this directory in VS Code. Website files are under `public/`. Open public/index.html to preview the static page.
 
 ## Editing the site
 
@@ -10,8 +10,14 @@ Extract the ZIP and open the portfolio folder in VS Code. Open index.html in a b
 - js/app.js renders personal details and handles project dialogs and the project index.
 - js/interactive.js and css/interactive.css control the floating menu, 3D skills cube, motion and contact form.
 - Continue to WhatsApp opens a chat with the international phone number in data/profile.js. Visitors review their name, email and message and tap Send in WhatsApp. This path does not save the draft in the site database.
-- The secondary action saves messages in the hosted site's private database. In the standalone copy it opens an email draft instead.
+- Send via website posts to the Vercel Function at `api/contact.js`. Visitors can switch to an email draft if saving fails.
 - index.html contains the page structure and fallback text.
 - assets/fonts contains the locally hosted fonts and their licenses.
 
 To add a project, copy an existing entry in data/profile.js, update its title, category, summary, URL and image path, and put the new screenshot in assets/images.
+
+## Deployment
+
+Import this repository into Vercel with the Other preset, repository root, no build command, and public as the output directory. Use Node 24. Connect a **private** Vercel Blob store to this project under Storage and redeploy with BLOB_READ_WRITE_TOKEN available in production. Keep secrets out of Git. View enquiries in the store under messages/. There are no automatic notifications. The previous hosting database is separate.
+
+Run `npm ci` and `npm test` for validation with mock storage. For local end-to-end testing use `npx vercel dev --listen 3000` with a linked development store.

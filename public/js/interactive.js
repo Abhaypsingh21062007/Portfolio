@@ -107,7 +107,7 @@ const form = document.querySelector(".message-form");
 const statusLine = form.querySelector('[role="status"]');
 const whatsapp = form.querySelector("#whatsapp");
 const submit = form.querySelector("#direct-message");
-const hosted = location.hostname === "abhay-portfolio-download-a827.abhaypsingh21607.chatgpt.site";
+const hosted = location.protocol === "https:" || location.port === "3000";
 const fields = form.elements;
 let pendingId;
 if (!hosted) submit.textContent = "Open email draft";
