@@ -155,7 +155,7 @@ html { scroll-padding-bottom: 95px; }
   margin-bottom: clamp(20px, 2.5vw, 32px);
   padding-right: 32px;
 }
-.work .section-title em { display: inline; font-style: normal; }
+.work .section-title em { display: inline; }
 .work .project-grid { gap: clamp(18px, 2.3vw, 34px); align-items: start; }
 .market-cover {
   container-type: inline-size;
@@ -185,7 +185,7 @@ html { scroll-padding-bottom: 95px; }
 .market-title {
   margin-left: 5.5%;
   width: 38%;
-  font: 700 9.1cqw/.96 var(--sans);
+  font: 620 9.1cqw/1.05 var(--display);
   letter-spacing: -.025em;
 }
 .market-caption {
