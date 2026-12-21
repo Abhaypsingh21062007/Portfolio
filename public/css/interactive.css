@@ -29,7 +29,7 @@ html { scroll-padding-bottom: 95px; }
 .dock :focus-visible { outline: 2px solid var(--paper); outline-offset: -3px; }
 #menu-toggle { display: none; border: none; background: none; }
 .section { padding-block: clamp(28px, 4vw, 56px); }
-.section-title { line-height: 1; }
+
 .bio, .section-heading > p { line-height: 1.6; }
 .project-cover { border-radius: 5px; }
 .social-icon:hover { transform: translateY(-4px); }
@@ -65,7 +65,7 @@ html { scroll-padding-bottom: 95px; }
   color: #fff4e5;
   border: 1px solid #ffe5c880;
   border-radius: 4px;
-  font: 400 2.35rem/1 var(--display);
+  font: 750 2.1rem/1 var(--sans);
   backface-visibility: hidden;
   transform: translateZ(46px);
 }
@@ -155,7 +155,7 @@ html { scroll-padding-bottom: 95px; }
   margin-bottom: clamp(20px, 2.5vw, 32px);
   padding-right: 32px;
 }
-.work .section-title em { display: inline; font-style: italic; }
+.work .section-title em { display: inline; font-style: normal; }
 .work .project-grid { gap: clamp(18px, 2.3vw, 34px); align-items: start; }
 .market-cover {
   container-type: inline-size;
@@ -185,9 +185,8 @@ html { scroll-padding-bottom: 95px; }
 .market-title {
   margin-left: 5.5%;
   width: 38%;
-  font: 500 9.1cqw/.96 var(--serif);
-  letter-spacing: -.065em;
-  font-variation-settings: "opsz" 28;
+  font: 700 9.1cqw/.96 var(--sans);
+  letter-spacing: -.025em;
 }
 .market-caption {
   display: grid;

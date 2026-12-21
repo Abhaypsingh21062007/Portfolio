@@ -1,31 +1,7 @@
 @font-face {
-  font-family: Anton;
-  src: url("../assets/fonts/anton.woff2") format("woff2");
-  font-display: swap;
-}
-@font-face {
-  font-family: Bodoni Moda;
-  src: url("../assets/fonts/bodoni-moda.woff2") format("woff2");
-  font-weight: 400 600;
-  font-display: swap;
-}
-@font-face {
-  font-family: Bodoni Moda;
-  src: url("../assets/fonts/bodoni-moda-italic.woff2") format("woff2");
-  font-weight: 400 600;
-  font-style: italic;
-  font-display: swap;
-}
-@font-face {
   font-family: DM Sans;
   src: url("../assets/fonts/dm-sans.woff2") format("woff2");
-  font-weight: 400 700;
-  font-display: swap;
-}
-@font-face {
-  font-family: Caveat;
-  src: url("../assets/fonts/caveat.woff2") format("woff2");
-  font-weight: 500;
+  font-weight: 400 900;
   font-display: swap;
 }
 
@@ -37,9 +13,7 @@
   --accent: #a64933;
   --terracotta: #ba6247;
   --line: #bcb2a3;
-  --serif: "Bodoni Moda", Georgia, serif;
   --sans: "DM Sans", Arial, sans-serif;
-  --display: Anton, Impact, "Arial Narrow", sans-serif;
 }
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
@@ -140,8 +114,8 @@ button:not(:disabled) { cursor: pointer; }
   position: relative;
   width: 94%;
   margin-inline: auto;
-  font: 400 clamp(48px, 22.15cqw, 281px)/1 var(--display);
-  letter-spacing: -.031em;
+  font: 900 clamp(48px, 22.15cqw, 281px)/1 var(--sans);
+  letter-spacing: -.025em;
   text-transform: uppercase;
 }
 .hero-title span {
@@ -181,8 +155,8 @@ button:not(:disabled) { cursor: pointer; }
 .hello { font-size: .85rem; letter-spacing: .125em; }
 .profile-name {
   margin-top: 6px;
-  font: 500 clamp(3.75rem, 7.7cqw, 6rem)/.82 var(--serif);
-  letter-spacing: -.062em;
+  font: 700 clamp(3.75rem, 7.7cqw, 6rem)/.96 var(--sans);
+  letter-spacing: -.025em;
   text-transform: uppercase;
 }
 .profile-name span { display: block; overflow-wrap: anywhere; }
@@ -193,7 +167,7 @@ button:not(:disabled) { cursor: pointer; }
   font-size: clamp(.82rem, 1.2cqw, .96rem);
   line-height: 1.47;
 }
-.signature { margin-top: 8px; font: 500 clamp(1.75rem, 3.55cqw, 2.5rem)/1 "Caveat", cursive; }
+.signature { margin-top: 8px; font: 650 1.1rem/1.25 var(--sans); }
 .vertical-label {
   position: absolute;
   display: flex;
@@ -256,8 +230,8 @@ button:not(:disabled) { cursor: pointer; }
   margin-bottom: 19px;
 }
 .section-title {
-  font: 500 clamp(1.9rem, 3.35vw, 3.1rem)/.91 var(--serif);
-  letter-spacing: -.067em;
+  font: 750 clamp(1.8rem, 3.2vw, 3rem)/1.06 var(--sans);
+  letter-spacing: -.025em;
   text-transform: uppercase;
 }
 .section-title em {
@@ -334,13 +308,13 @@ button:not(:disabled) { cursor: pointer; }
   top: 25%;
   left: 7%;
   white-space: pre-line;
-  font: 500 clamp(1.3rem, 3.35vw, 3.35rem)/.88 var(--serif);
+  font: 700 clamp(1.3rem, 3.35vw, 3.35rem)/.88 var(--sans);
   text-transform: uppercase;
-  letter-spacing: -.075em;
+  letter-spacing: -.025em;
 }
-.maison .cover-name { font-style: italic; }
+.maison .cover-name { font-style: normal; }
 .fieldnote .cover-name { top: 24%; font-size: clamp(1.2rem, 2.65vw, 2.55rem); }
-.outpace .cover-name { font-family: var(--display); letter-spacing: .015em; font-weight: 400; font-size: clamp(1.2rem, 2.9vw, 2.7rem); }
+.outpace .cover-name { font-family: var(--sans); letter-spacing: .015em; font-weight: 400; font-size: clamp(1.2rem, 2.9vw, 2.7rem); }
 .cover-rule {
   position: absolute;
   bottom: 11%;
@@ -356,7 +330,7 @@ button:not(:disabled) { cursor: pointer; }
   align-items: start;
   margin-top: 10px;
 }
-.project-number { font: 500 1.55rem/.93 var(--serif); letter-spacing: -.06em; color: var(--accent); }
+.project-number { font: 700 1.55rem/.93 var(--sans); letter-spacing: -.025em; color: var(--accent); }
 .project-name { display: block; font-size: .87rem; font-weight: 700; line-height: 1.2; }
 .project-type { display: block; margin-top: 3px; color: var(--muted); font-size: .75rem; line-height: 1.25; }
 .project-arrow {
@@ -396,12 +370,12 @@ button:not(:disabled) { cursor: pointer; }
 }
 .skills li::after { content: ""; height: 1px; background: #c99884; flex: 1; }
 .expertise-statement { align-self: center; }
-.quotation { display: block; height: 48px; font: 500 5.5rem/.93 var(--serif); color: #c48b76; }
+.quotation { display: block; height: 48px; font: 700 5.5rem/.93 var(--sans); color: #c48b76; }
 .expertise-statement > p {
   max-width: 18ch;
   margin-top: 9px;
-  font: 500 clamp(1.36rem, 2.65vw, 2.45rem)/1.05 var(--serif);
-  letter-spacing: -.05em;
+  font: 700 clamp(1.36rem, 2.65vw, 2.45rem)/1.05 var(--sans);
+  letter-spacing: -.025em;
 }
 .expertise-services { display: grid; gap: 14px; align-content: center; }
 .service { display: flex; gap: 12px; align-items: flex-start; }
@@ -416,13 +390,13 @@ button:not(:disabled) { cursor: pointer; }
   font-size: 1.3rem;
   line-height: 1;
 }
-.service-code { font: 600 .72rem/1 monospace; }
+.service-code { font: 600 .72rem/1 var(--sans); }
 .service h3 { font-size: .73rem; letter-spacing: .04em; text-transform: uppercase; }
 .service p { max-width: 36ch; margin-top: 2px; color: var(--muted); font-size: .81rem; line-height: 1.35; }
 .process-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 18px; }
 .process-grid article { border: 1px solid var(--line); padding: 18px; }
 .step { color: var(--accent); }
-.process-grid h3 { margin: 7px 0 5px; font: 500 1.65rem/1.08 var(--serif); letter-spacing: -.045em; }
+.process-grid h3 { margin: 7px 0 5px; font: 700 1.65rem/1.08 var(--sans); letter-spacing: -.025em; }
 .process-grid p { color: var(--muted); font-size: .82rem; }
 .technical-skills, .experience, .achievements {
   display: grid;
@@ -445,7 +419,7 @@ button:not(:disabled) { cursor: pointer; }
 .skill-groups summary::after {
   content: "+";
   color: var(--accent);
-  font: 400 1.6rem/1 var(--serif);
+  font: 400 1.6rem/1 var(--sans);
 }
 .skill-groups details[open] summary::after { content: "−"; }
 .skill-groups summary:hover, .skill-groups details[open] summary { color: var(--accent); }
@@ -457,7 +431,7 @@ button:not(:disabled) { cursor: pointer; }
   .skill-groups summary::after { grid-column: 2; grid-row: 1 / 3; }
 }
 .experience, .achievements { align-items: center; }
-.experience h3, .achievements h3 { color: var(--accent); font: 500 1.65rem/1.2 var(--serif); }
+.experience h3, .achievements h3 { color: var(--accent); font: 700 1.65rem/1.2 var(--sans); }
 .experience p, .achievements p { margin-top: 5px; }
 .experience p:last-child, .achievements p:last-child { max-width: 60ch; line-height: 1.5; font-size: .9rem; color: var(--muted); }
 .achievements a { color: var(--accent); text-decoration: underline; text-underline-offset: .2em; }
@@ -482,7 +456,7 @@ button:not(:disabled) { cursor: pointer; }
 .graduation span {
   display: block;
   color: var(--accent);
-  font: 500 2.3rem/1.15 var(--serif);
+  font: 700 2.3rem/1.15 var(--sans);
 }
 @media (max-width: 760px) {
   .education { grid-template-columns: 1fr; gap: 16px; }
@@ -533,7 +507,7 @@ button:not(:disabled) { cursor: pointer; }
   line-height: 1;
 }
 .close-button:hover { background: #e5d7c7; }
-.dialog-title { margin: 6px 0 15px; font: 500 clamp(2.3rem, 7vw, 4rem)/1 var(--serif); letter-spacing: -.075em; }
+.dialog-title { margin: 6px 0 15px; font: 700 clamp(2.3rem, 7vw, 4rem)/1 var(--sans); letter-spacing: -.025em; }
 .dialog-visual { margin-block: 14px; aspect-ratio: 1.9; }
 .dialog-visual .cover-name { font-size: clamp(2rem, 5vw, 4.3rem); }
 .dialog-visual .cover-topline { font-size: .65rem; }
@@ -580,8 +554,8 @@ button:not(:disabled) { cursor: pointer; }
   .profile-name { font-size: clamp(2.6rem, 10cqw, 4.4rem); }
   .hello { font-size: .63rem; }
   .role { font-size: .58rem; line-height: 1.35; margin-top: 11px; }
-  .bio { font-size: .75rem; max-width: 23ch; margin-top: 9px; }
-  .signature { font-size: 1.6rem; margin-top: 7px; }
+  .bio { font-size: .85rem; max-width: 23ch; margin-top: 9px; }
+  .signature { font-size: .88rem; margin-top: 7px; }
   .portrait { width: 54%; height: 80%; right: 0; }
   .hero-circle { width: 51%; right: -1%; bottom: -2%; }
   .stamp { width: 66px; right: .3%; bottom: 9%; }
@@ -621,8 +595,6 @@ button:not(:disabled) { cursor: pointer; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; }
 }
-.profile-name, .section-title, .cover-name, .project-number, .expertise-statement > p,
-.process-grid h3, .dialog-title { font-variation-settings: "opsz" 26; }
 .custom-project::after { content: none; }
 .custom-cover { display: block; width: 100%; height: 100%; object-fit: cover; }
 .case-link { justify-self: start; color: var(--accent); }
