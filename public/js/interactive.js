@@ -107,10 +107,19 @@ const form = document.querySelector(".message-form");
 const statusLine = form.querySelector('[role="status"]');
 const whatsapp = form.querySelector("#whatsapp");
 const submit = form.querySelector("#direct-message");
-const hosted = location.protocol === "https:" || location.port === "3000";
+let hosted = false;
+if (location.protocol === "https:" || location.port === "3000") {
+  fetch(form.action, { signal: AbortSignal.timeout(5000) })
+    .then(response => response.ok ? response.json() : null)
+    .then(config => {
+      if (!config?.enabled) return;
+      hosted = true;
+      submit.textContent = "Send via website";
+    }).catch(() => {});
+}
 const fields = form.elements;
 let pendingId;
-if (!hosted) submit.textContent = "Open email draft";
+submit.textContent = "Open email draft";
 form.addEventListener("input", event => {
   event.target.setCustomValidity("");
   pendingId = undefined;
