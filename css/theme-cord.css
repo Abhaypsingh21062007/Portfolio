@@ -1,0 +1,70 @@
+@property --paper-highlight {
+  syntax: "<color>"; inherits: true; initial-value: #fbf7ef;
+}
+@property --paper-shadow {
+  syntax: "<color>"; inherits: true; initial-value: #eee4d5;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #211e1b;
+  --paper-highlight: #302922;
+  --paper-shadow: #191715;
+  --ink: #f6efe3;
+  --muted: #cdc0b1;
+  --accent: #ed9b7e;
+  --line: #64584c;
+}
+:root[data-theme="dark"] .stamp:hover,
+:root[data-theme="dark"] .close-button:hover { background: #39322c; }
+:root[data-theme="dark"] .social-icon img { background: #f4efe5; border-radius: 5px; }
+:root[data-theme="dark"] .skip-link { color: var(--paper); }
+@media (prefers-reduced-motion: no-preference) {
+  :root { transition: --paper-highlight .32s ease, --paper-shadow .32s ease; }
+  body { transition: background-color .32s ease, color .32s ease; }
+}
+.theme-cord {
+  --length: 80px;
+  position: fixed;
+  top: 0;
+  right: max(2px, env(safe-area-inset-right), calc((100vw - 1350px) / 2));
+  width: 44px;
+  z-index: 8;
+  pointer-events: none;
+}
+.theme-cord::before {
+  content: "";
+  position: absolute; left: 18px; top: -3px;
+  width: 8px; height: 7px; border-radius: 2px;
+  background: linear-gradient(90deg,#6c4e36,#d4b488,#806044);
+}
+.cord-thread {
+  position: absolute; top: 2px; left: 20.5px;
+  width: 3px; height: var(--length);
+  transform-origin: center top;
+  border-radius: 2px;
+  background: repeating-linear-gradient(150deg,#7e654d 0 1px,#d9c49e 1px 3px);
+  box-shadow: 1px 0 1px #33231833;
+  pointer-events: auto; touch-action: none; cursor: grab;
+}
+button.cord-grip {
+  position: absolute; left: 0; top: calc(var(--length) - 19px);
+  width: 44px; height: 44px; display: grid; place-items: center;
+  padding: 0; border: 0; background: transparent; border-radius: 50%;
+  pointer-events: auto; touch-action: none; user-select: none; cursor: grab;
+}
+.cord-knob {
+  display: block; width: 13px; height: 24px;
+  border: 1px solid #8f6744; border-radius: 5px 5px 8px 8px;
+  background: linear-gradient(90deg,#95603e,#deb587 35%,#c7986e 64%,#865a3c);
+  box-shadow: inset 0 -3px 0 #70493155, 1px 2px 3px #2c201c44;
+}
+.theme-cord.is-grabbed .cord-knob { filter: brightness(1.16); }
+.theme-cord.is-grabbed .cord-grip, .theme-cord.is-grabbed .cord-thread { cursor: grabbing; }
+@media (max-width: 680px) { .theme-cord { --length: 70px; } }
+@media print { .theme-cord { display: none; } }
+/* Keep the header links clickable where the thin cord passes over them. */
+.cord-thread { pointer-events: none; }
+.cord-thread::after {
+  content: ""; position: absolute; top: 50px; bottom: 0; left: -5px; right: -5px;
+  pointer-events: auto; touch-action: none;
+}

@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4efe5">
+  <meta name="description" content="Abhay Pratap Singh’s portfolio featuring Kisaan Bazaar and GurVista.">
+  <title>Abhay Pratap Singh — Portfolio</title>
+  <link rel="icon" href="./assets/images/mark.png" type="image/png">
+  <link rel="preload" href="./assets/fonts/anton.woff2" as="font" type="font/woff2" crossorigin>
+  <script>
+    try {
+      if (localStorage.getItem("portfolio-theme") === "dark") document.documentElement.dataset.theme = "dark";
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="./css/styles.css">
+  <link rel="stylesheet" href="./css/theme-cord.css">
+  <script defer src="./js/theme-cord.js"></script>
+  <script defer src="./data/profile.js"></script>
+  <script defer src="./js/app.js"></script>
+  <link rel="stylesheet" href="./css/interactive.css">
+  <script defer src="./js/interactive.js"></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="theme-cord" hidden>
+    <span class="cord-thread" aria-hidden="true"></span>
+    <button class="cord-grip" type="button" role="switch" aria-label="Dark mode"
+            aria-checked="false" aria-describedby="cord-help" title="Pull down to switch theme">
+      <span class="cord-knob" aria-hidden="true"></span>
+    </button>
+    <span id="cord-help" hidden>Pull down to switch theme, or press Space or Enter.</span>
+  </div>
+  <nav class="dock" aria-label="Portfolio sections">
+    <button type="button" aria-expanded="false" aria-controls="destinations" id="menu-toggle">Menu <span aria-hidden="true">+</span></button>
+    <div id="destinations">
+      <a href="#top" aria-current="location">Home</a>
+      <a href="#work">Work</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#achievements">Awards</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+  <div class="shell">
+    <header class="masthead">
+      <a class="wordmark" href="#top" aria-label="Portfolio home">
+        <span class="star" aria-hidden="true"></span>
+        <span data-profile="headerRole">Abhay Pratap Singh</span>
+      </a>
+      <a class="arrow-link availability" href="#contact">
+        <span data-profile="availability">Get in touch</span>
+        <span class="arrow" aria-hidden="true"></span>
+      </a>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="portfolio-heading">
+        <p class="vertical-label hero-left" aria-hidden="true">Web <i></i> Development</p>
+        <h1 class="hero-title" id="portfolio-heading"><span>Portfolio</span></h1>
+        <div class="hero-circle" aria-hidden="true"></div>
+        <img class="portrait" src="./assets/images/abhay-pratap-singh.webp" alt="Abhay Pratap Singh" fetchpriority="high">
+        <div class="hero-intro">
+          <p class="eyebrow hello">Hello, I’m</p>
+          <h2 class="profile-name"><span>Abhay</span><span>Pratap Singh</span></h2>
+          <p class="eyebrow role" data-profile="role">Aspiring Software Engineer</p>
+          <p class="bio" data-profile="bio">I’m a second-year B.Tech CSE student in my third semester at ABES Engineering College, Ghaziabad. Building and pitching GurVista is a step toward my goal of founding a startup.</p>
+          <p class="signature" data-profile="name" aria-hidden="true">Abhay Pratap Singh</p>
+        </div>
+        <button type="button" class="stamp" aria-haspopup="dialog" aria-label="View selected work: GurVista">
+          <span class="stamp-ring" aria-hidden="true"></span>
+          <span class="stamp-copy" aria-hidden="true">Selected work<br><strong>GurVista</strong></span>
+        </button>
+        <p class="vertical-label hero-right" aria-hidden="true">Computer science <i></i> Engineering</p>
+      </section>
+
+      <section class="section work" id="work" aria-labelledby="work-heading">
+        <div class="section-heading">
+          <h2 class="section-title" id="work-heading">Selected <em>Work</em></h2>
+          <button class="arrow-link" type="button" id="open-index" aria-haspopup="dialog">
+            Project index <span class="arrow" aria-hidden="true"></span>
+          </button>
+        </div>
+        <div class="project-grid" id="projects"></div>
+      </section>
+
+      <section class="section technical-skills" id="skills" aria-labelledby="skills-heading">
+        <div class="skill-display">
+          <h2 class="section-title" id="skills-heading">Technical <em>Skills</em></h2>
+          <button type="button" class="scene" aria-label="Explore skills. Drag, click or use arrow keys." aria-controls="skill-list">
+            <span class="cube" aria-hidden="true">
+              <span>APS</span><span>C++</span><span>&lt;/&gt;</span><span>DB</span><span>AI</span><span>Git</span>
+            </span>
+          </button>
+          <p class="cube-caption">Drag or tap to explore</p>
+        </div>
+        <div class="skill-groups" id="skill-list">
+          <details>
+            <summary>Programming <span data-profile="languages">C++ · Python</span></summary>
+            <p>C++ gives me control over memory and performance. Python lets me try out an idea in a few lines of code.</p>
+          </details>
+          <details>
+            <summary>Frontend <span data-profile="frontend">HTML · CSS · JavaScript</span></summary>
+            <p>On this portfolio, HTML structures the page, CSS adapts it to different screens, and JavaScript powers the pull-cord theme switch.</p>
+          </details>
+          <details>
+            <summary>Databases <span data-profile="databases">MongoDB</span></summary>
+            <p>MongoDB stores data in documents. A single product document can hold a name, a price and a list of images.</p>
+          </details>
+          <details>
+            <summary>Computer science <span data-profile="csTopics">DSA · Artificial Intelligence</span></summary>
+            <p>Data structures and algorithms (DSA) cover how to organize data and solve problems efficiently. Artificial intelligence includes techniques for finding patterns and making predictions.</p>
+          </details>
+          <details id="tools">
+            <summary>Tools &amp; platforms <span data-profile="tools">Git · GitHub · VS Code · Vercel · Postman · Canva</span></summary>
+            <p>I write code in VS Code, track changes with Git and host my repositories on GitHub. I use Postman to test APIs, Canva to create graphics and Vercel to deploy my projects.</p>
+          </details>
+        </div>
+      </section>
+
+      <section class="section experience" id="experience" aria-labelledby="experience-heading">
+        <h2 class="section-title" id="experience-heading">Experience</h2>
+        <div>
+          <h3 data-profile="currentRole">Technical Team Member</h3>
+          <p><span data-profile="organization">E-Cell ABESEC</span> · Present</p>
+          <p data-profile="responsibilities">I build websites for E-Cell and help plan and run technical events.</p>
+        </div>
+      </section>
+
+      <section class="section achievements" id="achievements" aria-labelledby="achievements-heading">
+        <h2 class="section-title" id="achievements-heading">Achievements</h2>
+        <div>
+          <h3 data-profile="award">Jury Choice Award</h3>
+          <p data-profile="awardEvent">GrowthX Conclave 2026</p>
+          <p><a href="#gurvista">GurVista</a>, a marketplace for jaggery and sugarcane bagasse from Muzaffarnagar, won the Jury Choice Award in the business pitch competition.</p>
+        </div>
+      </section>
+
+      <section class="section education" id="education" aria-labelledby="education-heading">
+        <h2 class="section-title" id="education-heading">Education</h2>
+        <div>
+          <h3 data-profile="degree">B.Tech in Computer Science and Engineering</h3>
+          <p data-profile="college">ABES Engineering College, Ghaziabad</p>
+          <p class="cgpa">CGPA <strong data-profile="cgpa">9.13</strong></p>
+        </div>
+        <p class="graduation">Expected graduation <span data-profile="graduationYear">2029</span></p>
+        <div class="school">
+          <h3 data-profile="school">Tiny Tots Public School</h3>
+          <p class="school-scores">
+            <span>Class 12 <strong data-profile="class12Score">80%</strong></span>
+            <span>Class 10 <strong data-profile="class10Score">85%</strong></span>
+          </p>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact" aria-labelledby="contact-heading">
+        <div>
+          <p class="eyebrow contact-kicker"><span class="star" aria-hidden="true"></span> Get in touch</p>
+          <h2 class="section-title" id="contact-heading">Let’s <em>Connect.</em></h2>
+          <div class="contact-details">
+          <p id="contact-message">Find me on LinkedIn and GitHub.</p>
+          <a class="arrow-link email-link" id="email-link" hidden><span></span><span class="arrow" aria-hidden="true"></span></a>
+          <div><a class="arrow-link email-link" id="phone-link" hidden></a></div>
+          <div class="socials" id="socials"></div>
+          </div>
+        </div>
+        <form class="message-form" method="post" action="./api/contact" aria-label="Contact Abhay">
+          <label>Your name<input name="name" autocomplete="name" required maxlength="80" pattern=".*\S.*"></label>
+          <label>Email address<input name="email" type="email" autocomplete="email" required maxlength="254"></label>
+          <label>Message<textarea name="message" rows="4" required maxlength="3000" placeholder="What would you like to work on?"></textarea></label>
+          <div class="contact-actions">
+            <button type="submit" id="whatsapp" aria-describedby="whatsapp-help">Continue to WhatsApp</button>
+            <button type="submit" id="direct-message">Send via website</button>
+          </div>
+          <p id="whatsapp-help">WhatsApp will open with your details and message. Tap Send there to reach me.</p>
+          <p role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p id="site-credit">Abhay Pratap Singh</p>
+      <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </footer>
+  </div>
+
+  <dialog class="portfolio-dialog" id="project-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-top">
+      <span class="eyebrow" id="dialog-kicker"></span>
+      <form method="dialog"><button class="close-button" aria-label="Close dialog" autofocus>×</button></form>
+    </div>
+    <h2 class="dialog-title" id="dialog-title"></h2>
+    <div id="dialog-body"></div>
+  </dialog>
+</body>
+</html>
