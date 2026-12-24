@@ -53,4 +53,16 @@ const projects = [
     url: "https://frontend-omega-bice-24.vercel.app/",
     summary: "A marketplace connecting farmers, consumers, and bulk buyers. Visitors can explore the site in English or Hindi and choose a buying or selling role.",
   },
+  {
+    title: "Amazon Clone",
+    id: "amazon-clone",
+    category: "E-commerce UI clone",
+    scope: "My first web development project",
+    image: "./assets/images/amazon-clone.jpg",
+    imageAlt: "My recreation of the Amazon India homepage with navigation, promotional banner and shopping categories",
+    url: "https://abhaypsingh21062007.github.io/",
+    source: "https://github.com/Abhaypsingh21062007/abhaypsingh21062007.github.io",
+    summary: "For my first web project, I recreated the Amazon India homepage using HTML, CSS and Font Awesome. I built the navigation bar, promotional banner and product grids to practice layout and spacing.",
+    approach: "This is a static frontend demo. Search, checkout and payments are outside its scope.",
+  },
 ];

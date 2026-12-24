@@ -144,6 +144,7 @@ function openProject(project, index, fromIndex = false) {
   if (project.approach) copy.append(element("p", "", project.approach));
   const link = externalLink("Visit project ↗", project.url, "arrow-link case-link");
   if (link) copy.append(link);
+  if (project.source) copy.append(externalLink("View source on GitHub ↗", project.source, "arrow-link case-link"));
   if (fromIndex) {
     const back = element("button", "arrow-link case-link", "← Project index");
     back.type = "button";
@@ -176,9 +177,14 @@ projects.forEach((project, index) => {
   if (project.id) card.id = project.id;
   card.type = "button";
   card.setAttribute("aria-haspopup", "dialog");
-  if (project.id === "gurvista" || project.id === "kisaan") {
+  if (project.id === "gurvista" || project.id === "kisaan" || project.id === "amazon-clone") {
     const cover = element("span", "market-cover");
-    cover.append(element("span", "market-title", project.title));
+    const title = element("span", "market-title", project.title);
+    if (project.id === "amazon-clone") {
+      title.prepend(element("span", "first-project", "My first project"));
+      cover.style.setProperty("--storefront", 'url("' + new URL(project.image, document.baseURI).href + '")');
+    }
+    cover.append(title);
     const caption = element("span", "market-caption");
     const number = element("span", "project-number", projectNumber(index));
     number.setAttribute("aria-hidden", "true");

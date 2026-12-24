@@ -219,3 +219,32 @@ html { scroll-padding-bottom: 95px; }
   .market-caption { gap: 8px; font-size: .84rem; padding-block: 12px; }
   .market-action { font-size: .65rem; }
 }
+
+#amazon-clone { grid-column: 1 / -1; }
+#amazon-clone .market-cover {
+  background: linear-gradient(120deg, #13202e, #354961);
+}
+#amazon-clone .market-cover::before {
+  inset: 14% auto auto 47%;
+  width: 55%;
+  aspect-ratio: 1280 / 820;
+  background: var(--storefront) center / cover;
+  border-radius: 8px;
+  box-shadow: 0 1cqw 3cqw #09142199;
+  rotate: -5deg;
+}
+#amazon-clone .market-cover::after { background: none; }
+#amazon-clone .market-title { width: 42%; }
+.first-project {
+  display: block;
+  font: 700 2.65cqw/1.3 var(--sans);
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: #ffba63;
+  margin-bottom: 1.5cqw;
+}
+@media (min-width: 851px) {
+  #amazon-clone .market-cover { aspect-ratio: 4.1; }
+  #amazon-clone .market-title { margin-left: 2.7%; font-size: 4.45cqw; }
+  .first-project { font-size: max(.75rem, 1.15cqw); margin-bottom: .8cqw; }
+}
