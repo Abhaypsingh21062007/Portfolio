@@ -2,6 +2,8 @@
 
 [View live portfolio](https://abhay-pratap-singh-pi.vercel.app/)
 
+[Amazon Clone](https://abhaypsingh21062007.github.io/) was my first web project. I recreated the Amazon India homepage using HTML, CSS and Font Awesome.
+
 Open this directory in VS Code. Website files are under `public/`. Open public/index.html to preview the static page.
 
 ## Editing the site
