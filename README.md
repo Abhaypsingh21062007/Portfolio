@@ -1,5 +1,7 @@
 # Abhay Pratap Singh — Portfolio
 
+[View live portfolio](https://abhay-pratap-singh-pi.vercel.app/)
+
 Open this directory in VS Code. Website files are under `public/`. Open public/index.html to preview the static page.
 
 ## Editing the site
